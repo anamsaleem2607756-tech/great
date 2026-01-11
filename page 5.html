@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Distance Hurts</title>
+<style>
+body {
+  background: linear-gradient(#000428, #004e92);
+  color: white;
+  font-family: Georgia;
+  text-align: center;
+  padding: 40px;
+  overflow: hidden;
+}
+p {
+  max-width: 850px;
+  margin: auto;
+  font-size: 1.2em;
+  line-height: 1.9;
+  animation: fadeIn 3s ease;
+}
+.heart {
+  position: absolute;
+  font-size: 24px;
+  animation: floatUp 6s infinite;
+  opacity: 0.6;
+}
+@keyframes floatUp {
+  0% { bottom: -20px; opacity: 0; }
+  50% { opacity: 1; }
+  100% { bottom: 100%; opacity: 0; }
+}
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.btn {
+  margin-top: 30px;
+  padding: 15px 25px;
+  background: #ff7675;
+  color: white;
+  text-decoration: none;
+  border-radius: 30px;
+}
+</style>
+</head>
+<body>
+
+<h1>Distance Makes Everything Harder</h1>
+
+<p>
+Being far away already hurts, Riddhi. Not being able to see you, hear you,
+or fix things instantly breaks me inside. I replay moments in my head and
+wish I had chosen better words. I wish I had protected your feelings more.
+</p>
+
+<a href="index.html" class="btn">Back Home 🏠</a>
+
+<!-- floating hearts -->
+<div class="heart" style="left:10%">❤️</div>
+<div class="heart" style="left:40%">💔</div>
+<div class="heart" style="left:70%">❤️</div>
+
+</body>
+</html>
